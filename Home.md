@@ -1,3 +1,3 @@
 # Welcome to the ChessBot wiki!
-Across the next few entries i will be detailing the development process of my chess robot.
+Welcome to my blog! Here, I will be sharing my journey of developing a chess robot. This project, inspired by my passion for both robotics and chess, aims to create an intelligent and interactive chess-playing robot. From designing the mechanical components to programming the robot, I will document each step, sharing challenges, and breakthroughs along the way. 
 
