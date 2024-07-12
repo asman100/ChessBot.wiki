@@ -17,35 +17,35 @@ Anyways it made sense to start off with the mechanism so that everything else in
 The gantry is built to be accessible to anyone that has access to a 3D printer and 3D printer parts. We are using standard 2020 V-slots for the framing and Gantry Carriages designed by Open Builds. Attaching to those are some self designed parts to hold all the pulleys and idlers for the belts, Such as the following:
 
 ***
-Right Carriage attachment:
+### Right Carriage attachment:
 
 ![image](https://github.com/user-attachments/assets/138eb2d6-428e-46c2-b146-860f6f5a5e03)
 ![image](https://github.com/user-attachments/assets/3b1ed65c-1e0b-435d-877d-ca95df82cbb1)
 
 ***
-Left Carriage attachment:
+### Left Carriage attachment:
 
 ![image](https://github.com/user-attachments/assets/2ecd892e-7bf6-4619-b4a2-3e6ed2e91bbc)
 ![image](https://github.com/user-attachments/assets/41a18f5d-83b3-492f-9a85-e1d1e2f8ab25)
 
 
 ***
-Corner Stabilizers:
+### Corner Stabilizers:
 
 ![image](https://github.com/user-attachments/assets/e93c104a-a199-4de5-aee0-b5f6ebf10a0f)
 ***
-End Effector:
+### End Effector:
 
 ![image](https://github.com/user-attachments/assets/9f2cacd4-a265-4d15-893c-c519b170ef19)
 
 ![image](https://github.com/user-attachments/assets/7ad500cf-a5db-40ba-bd45-cea314206a9f)
 
-***
+ ***
 As you can see the End effector has clamping plates to keep the belts secure and the electromagnet is gracefully attached to the top. 
 However at the back it's all business with screws keeping everything tight.
 
 ***
-Nema 17 Plates:
+### Nema 17 Plates:
 
 ![image](https://github.com/user-attachments/assets/e39a1eac-5eb8-451b-99a2-2dd7bfdf1239)
 
