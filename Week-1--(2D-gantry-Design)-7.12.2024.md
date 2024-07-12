@@ -1,4 +1,4 @@
-## Welcome to the first post of this wiki dedicated to the development of my chess robot! So as we discussed prior in the literature review we will be using CoreXY control theory to operate the 2D gantry. CoreXY is a popular control method for some 3D printers, but we'll only be operating it in 2 dimensions. CoreXY is unique as it uses both motors in tandem to move in X and Y without needing to have motor mounted on the end effector beam as seen in the following image from CoreXY documentation:
+ Welcome to the first post of this wiki dedicated to the development of my chess robot! So as we discussed prior in the literature review we will be using CoreXY control theory to operate the 2D gantry. CoreXY is a popular control method for some 3D printers, but we'll only be operating it in 2 dimensions. CoreXY is unique as it uses both motors in tandem to move in X and Y without needing to have motor mounted on the end effector beam as seen in the following image from CoreXY documentation:
 
 
 
@@ -17,7 +17,7 @@ Anyways it made sense to start off with the mechanism so that everything else in
 The gantry is built to be accessible to anyone that has access to a 3D printer and 3D printer parts. We are using standard 2020 V-slots for the framing and Gantry Carriages designed by Open Builds. Attaching to those are some self designed parts to hold all the pulleys and idlers for the belts, Such as the following:
 
 ***
-## Right Carriage attachment:
+### Right Carriage attachment:
 
 ![image](https://github.com/user-attachments/assets/138eb2d6-428e-46c2-b146-860f6f5a5e03)
 ![image](https://github.com/user-attachments/assets/3b1ed65c-1e0b-435d-877d-ca95df82cbb1)
