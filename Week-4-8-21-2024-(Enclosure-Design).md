@@ -94,7 +94,7 @@ Arrived Acrylic Panels+
 
 
 # PCBs and Parts arrival
-
+PCBs have been made finally and arrived. However one small modification was made to bring down the width from 20cm to 17 cm as to fit the Manufacturers constraints. Parts are still to be Soldered on it which will be completed through out the coming week.
 ***
 ![IMG-20240729-WA0038](https://github.com/user-attachments/assets/42c6edf0-e447-41e0-8f86-349ff62e2c17)
 ***
