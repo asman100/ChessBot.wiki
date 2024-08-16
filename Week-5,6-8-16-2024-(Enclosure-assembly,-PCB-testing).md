@@ -1,11 +1,15 @@
 Sorry for delays on last weeks update. Unfortunately, I tore my ankle so work has been tough to get done. However I'm pushing through and managing.
 
 # Enclosure assembly
+So this is the start of assembling all the acrylic panels for the casing of the project. Though it is quite large this is merely a prototype for what i can imagine with the knowledge i now possess good be a much smaller solution to this very problem. I would later realize the acrylic panels are rather flimsy and need extra support to keep them straight and fixed, which is a problem I will attempt to fix in the days to come.
 ![WhatsApp Image 2024-08-16 at 17 14 44 (4)](https://github.com/user-attachments/assets/6ad87587-c059-4ba3-839a-4efb56b9beef)
+These are the new mounts for the gantry which are easier to mount on the gantry first then on the board rather than having to do it all in one shot.
+![WhatsApp Image 2024-08-16 at 17 14 44](https://github.com/user-attachments/assets/a3b08b2f-0f6d-4e52-98f0-834830dee01f)
 ![WhatsApp Image 2024-08-16 at 17 14 44 (3)](https://github.com/user-attachments/assets/8a1e02db-b6c5-4d2e-99e3-570dfbead9ab)
+This is the new Y-stop mount.
 ![WhatsApp Image 2024-08-16 at 17 14 44 (2)](https://github.com/user-attachments/assets/e5aea64f-d242-4d3f-b806-4a0aaf1de41d)
 ![WhatsApp Image 2024-08-16 at 17 14 44 (1)](https://github.com/user-attachments/assets/103214f3-ec61-4c51-99b1-f7d1915c9aee)
-![WhatsApp Image 2024-08-16 at 17 14 44](https://github.com/user-attachments/assets/a3b08b2f-0f6d-4e52-98f0-834830dee01f)
+
 ![WhatsApp Image 2024-08-16 at 17 14 43 (6)](https://github.com/user-attachments/assets/e37e6cd2-6210-470e-8f23-52f362f1f9c1)
 ![WhatsApp Image 2024-08-16 at 17 14 43 (5)](https://github.com/user-attachments/assets/88eab3e1-60e7-4cc6-a420-b91d1d592b87)
 ![WhatsApp Image 2024-08-16 at 17 14 43 (4)](https://github.com/user-attachments/assets/683b125d-eeeb-41c3-afa4-096f7505b7fc)
