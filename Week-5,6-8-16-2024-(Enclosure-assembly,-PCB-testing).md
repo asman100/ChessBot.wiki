@@ -43,6 +43,8 @@ https://github.com/user-attachments/assets/8c36d4f5-7989-4302-b62e-bf864584fb1f
 
 
 # PCB Testing
+Testing the sensors on the PCBs this week has not gone to plan. Its a setback but one that hopefully leads us to a better path. The following are the soldered PCBs with all the reed switches and the 16 channel Mux. The issue i faced was floating values from the reed switches, which i quickly countered with using a pull down resistor setup. However, that was not the only issue as some switches triggered and some failed to do so. The issue was that these reed switches even though they looked mostly okay on the outside, the force of their pins being bent and soldered effectively rendered them useless. So however sad it is we must shift back to the old design of using Hall effect sensors, A3144 sensor to be exact which is tested in the video towards the end.
+***
 ![WhatsApp Image 2024-08-16 at 17 13 41](https://github.com/user-attachments/assets/92e30ca7-04b6-407b-8fd0-37053fa31c8d)
 ![WhatsApp Image 2024-08-16 at 17 13 40](https://github.com/user-attachments/assets/0aaa0f2f-d07a-45b7-beaa-fb4355ca4c06)
 ![WhatsApp Image 2024-08-16 at 17 13 41 (1)](https://github.com/user-attachments/assets/88ed5d43-10b9-4de8-9588-71b43738afb1)
@@ -50,4 +52,16 @@ https://github.com/user-attachments/assets/8c36d4f5-7989-4302-b62e-bf864584fb1f
 ![WhatsApp Image 2024-08-16 at 17 14 43 (2)](https://github.com/user-attachments/assets/3f25c555-f5dd-4e53-8e2e-58513496d661)
 ![WhatsApp Image 2024-08-16 at 17 14 43 (1)](https://github.com/user-attachments/assets/5101dab3-e690-4bad-85a4-17ca9b37273a)
 ![WhatsApp Image 2024-08-16 at 17 14 43](https://github.com/user-attachments/assets/28dac8b0-e10e-4304-9d7b-b0147327b35f)
-https://github.com/user-attachments/assets/e0501873-c319-4b73-9bb4-49eae1a51ab7
+***
+New Schematic
+***
+![image](https://github.com/user-attachments/assets/98844e8f-887d-4c9e-8bfe-408ffaa8c2a1)
+
+***
+However the added complexity of having one more pin makes it a more difficult board to route and produce on a single layer. However we will hopefully see the results next week. Though the tested ratings on these sensors promise to make them effective in this application and withstand more of a beating than the reed switches.
+*** 
+Testing Sensor
+***
+https://github.com/user-attachments/assets/ec3b8346-8995-49c1-a59b-4ad52cb9396f
+
+
