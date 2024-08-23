@@ -54,4 +54,4 @@ Finally after all of them were tested and mounted and all modifications were mad
 ***
 ![WhatsApp Image 2024-08-24 at 00 27 19](https://github.com/user-attachments/assets/d9045f93-2551-479b-8016-50fe538f9a7f)
 *** 
-If i say myself i am excited to wire up and code this thing. Hopefully next weeks updated will contain all the wiring nightmares and some beginner code for getting the chess operation underway.
+If i say myself i am excited to wire up and code this thing. Hopefully next weeks updated will contain all the wiring blunders and some beginner code for getting the chess operation underway.
