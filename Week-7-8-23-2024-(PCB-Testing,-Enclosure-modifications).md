@@ -4,12 +4,17 @@ To Wrap up modifying the enclosure hopefully solving a lot of the problems I've 
 ![WhatsApp Image 2024-08-24 at 00 29 57 (1)](https://github.com/user-attachments/assets/4ef7073c-643c-4ba5-a36c-6f07a55dc9aa)
 ![WhatsApp Image 2024-08-24 at 00 29 57](https://github.com/user-attachments/assets/65234015-51c5-4069-8b37-320f2e8557b6)
 ***
+The issue i had with the PCBs being mounted in the manner they are is they tend to droop a little bit at the edges which could cause the end effector to collide with them. Having already needed side supports for the top panel, I designed a support with an attachment for the PCBs to fit in which hold them up quite nicely.
+***
 ![WhatsApp Image 2024-08-24 at 00 27 51](https://github.com/user-attachments/assets/3ae919e4-cdc0-41f8-8507-ffc7ce24ee4d)
 ![WhatsApp Image 2024-08-24 at 00 27 48](https://github.com/user-attachments/assets/cc76b705-7ba3-423c-bd0b-1d91f8ecff51)
-
+***
+The front panel needed supports and an accompanying case for the screen when it is installed. The case design was provided by Arduino and i modified it to include a support for the front side of the top panel to ensure it's correctly in place.
 ![WhatsApp Image 2024-08-24 at 00 27 52](https://github.com/user-attachments/assets/0016777e-8cf5-43bb-a500-9e9475b42501)
 ![WhatsApp Image 2024-08-24 at 00 27 53](https://github.com/user-attachments/assets/ed361516-d194-4e12-a48a-5dea1934b730)
 ![WhatsApp Image 2024-08-24 at 00 27 20](https://github.com/user-attachments/assets/ca2e691b-351b-47ab-8b5c-ca8c285eedef)
-
+***
+Following all that i added the power input to the enclosure and wired it up as shown below.
+***
 https://github.com/user-attachments/assets/1e7332e8-1871-47fe-a11f-d1641de93ac3
-
+***
