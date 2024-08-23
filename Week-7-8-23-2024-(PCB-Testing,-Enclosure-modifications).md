@@ -18,3 +18,21 @@ Following all that i added the power input to the enclosure and wired it up as s
 ***
 https://github.com/user-attachments/assets/1e7332e8-1871-47fe-a11f-d1641de93ac3
 ***
+# PCB Testing
+![WhatsApp Image 2024-08-24 at 00 27 53 (2)](https://github.com/user-attachments/assets/f604c8a9-e56c-4d13-a51b-a9908c6d0769)
+![WhatsApp Image 2024-08-24 at 00 27 53 (1)](https://github.com/user-attachments/assets/816f5981-a512-4ef0-8943-a1161989b696)
+***
+
+
+https://github.com/user-attachments/assets/56c24d81-548e-476d-aa2d-71f84ee1b574
+
+
+https://github.com/user-attachments/assets/9b1f9c85-48f4-40a4-8674-306bfbaa235f
+
+
+
+https://github.com/user-attachments/assets/ae7bb7c3-75f1-4eb2-bf83-9a9e5b3bd351
+
+
+https://github.com/user-attachments/assets/d6e40598-ea4b-4163-b678-4e2ad5c57122
+
