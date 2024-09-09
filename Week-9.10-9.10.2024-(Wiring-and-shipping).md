@@ -43,6 +43,8 @@ looping cables around this thing is no easy task as none of them can coexist in 
 ***
 In the first image you can clearly see the result of the wiring efforts. No cables in the way of detection or movement. This solution effectively solves the cabling problem and makes the panel easily detachable for easy maintenance. As well all the cables were soldered and taped so no tug of war can pull them apart.
 
+Furthermore, the way this was wired includes soldering all the selection and signal cables together, excluding the enable cables which gives us control over which board we are reading from.
+
 *Final Updates
 The screen has finally been obtained and its undergoing testing currently and I will have to code a GUI for it soon. 
 ***
