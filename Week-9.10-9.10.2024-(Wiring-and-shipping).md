@@ -67,5 +67,5 @@ Finally, the chess poster/sticker has been printed and attached. Feast your eyes
 It not only looks dashing with its deep blacks, but also covers up the wiring beneath it which is always a pro.
 
 # Code
-I've just yet arrived to dubai so the code is still a work in progress however some mock ups are present in the repo. Adding to that the ROS package has been committed from the RPI and is yet to see some action.
+I've just yet arrived to dubai so the code is still a work in progress however some mock ups are present in the repo. Adding to that the ROS package has been committed from the RPI and is yet to see some action. However the code present for the ramps board communicates its data over topics and is controlled through them. This we'll get into more on the next update.
 
