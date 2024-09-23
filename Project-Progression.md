@@ -21,9 +21,8 @@
 
 ***
 
-🔜 Enclosure Assembly
+✅ Enclosure Assembly
 
+✅ PCB Parts Soldering
 ***
-🔜 PCB Parts Soldering
-***
-🔜 Chess Coding
+✅ Chess Coding
