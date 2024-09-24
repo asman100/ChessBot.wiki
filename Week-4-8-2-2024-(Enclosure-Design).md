@@ -50,6 +50,10 @@ Following hearing a staggering quote from my 3D printer guy a change of material
 ***
 ![image](https://github.com/user-attachments/assets/d0396413-7da6-4e54-aeb5-53b2485734de)
 ***
+Top panel
+***
+![image](https://github.com/user-attachments/assets/4298c3d9-7b76-48e6-8840-1199421fc285)
+***
 Front Top Panel
 ***
 ![image](https://github.com/user-attachments/assets/63b44e93-3ba5-4ded-8d16-f7bb9e48496f)
