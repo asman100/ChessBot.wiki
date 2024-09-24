@@ -1,5 +1,5 @@
 # Chess Playing Board
 lets start off this final update with the big news, the following video:
 ***
-<iframe width="560" height="315" src="https://www.youtube.com/embed/VNf8TPJNRsk?si=v0nSjaYxhscEVuA4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+[![Chess Game](https://img.youtube.com/vi/VNf8TPJNRsk/0.jpg)](https://www.youtube.com/watch?v=VNf8TPJNRsk)
 ***
