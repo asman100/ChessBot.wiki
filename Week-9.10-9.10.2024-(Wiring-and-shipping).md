@@ -22,7 +22,8 @@ This clearly shows that this idea works and detects the pieces correctly.
 ***
 New PCB Holders were designed to eliminate bending the PCBs and allow some movement for proper adjustment.
 ***
-![Uploading PCBholder1.png…]()
+![PCBholder1](https://github.com/user-attachments/assets/aa9910de-cceb-4ce8-aff7-5810a3512f97)
+
 ![PCBHOLDER2](https://github.com/user-attachments/assets/46e3671f-ef51-498c-b692-e7ce1e69c407)
 
 # Enclosure update
