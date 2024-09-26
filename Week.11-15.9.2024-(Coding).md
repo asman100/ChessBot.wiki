@@ -10,7 +10,7 @@ you'll find a quick run through in the video below:
 ***
 [Screencast_15-09-24_20:18:39.webm](https://github.com/user-attachments/assets/77095e54-477b-4d55-a61e-863549938fbf)
 ***
-#GUI Development
+## GUI Development
 So the GUI was developed using ewin on an arduino GIGA. Relatively new board with relatively new ways to program an arduino product as it uses Mbed OS. However lets not get into that right now. 
 ***
 The approach to this was to have an introductory screen then a game setup screen and then play with added buttons for ending the turn and surrendering. which is exactly what we ended up with.
