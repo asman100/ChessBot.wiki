@@ -85,6 +85,16 @@ Corner Supports
 ![image](https://github.com/user-attachments/assets/86c063bc-726f-4204-ae37-0a163a43db63)
 ![image](https://github.com/user-attachments/assets/d68d00e7-3ec5-480b-8a59-e123e53f21a6)
 ***
+Magnet Mount For top panel
+***
+![toppanelmagnetthing](https://github.com/user-attachments/assets/c37bb3bd-4951-408e-9cb9-c7a5ef110cfb)
+***
+Side Supports
+***
+![sidesupports](https://github.com/user-attachments/assets/b1d4d22e-440f-4a07-ae8a-eb3c3c1e33de)
+
+
+***
 Chess Pieces Sourced from GrabCad scaled to desired Dimension and magnet holes.
 ![WhatsApp Image 2024-08-04 at 11 19 43](https://github.com/user-attachments/assets/cbcb704d-99a3-4baa-afbd-57ce94f719ba)
 ***
