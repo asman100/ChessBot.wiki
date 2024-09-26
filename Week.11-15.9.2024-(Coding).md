@@ -25,6 +25,10 @@ https://github.com/user-attachments/assets/0ecfcf1a-f20b-4c49-852a-89a8087f4f4f
 ***
 Finally here we added a game screen and a piece positioning screen to make sure all the pieces are detected.
 ***
+
+https://github.com/user-attachments/assets/17734c04-c23f-482f-bf0f-5a291d73ec7e
+
+***
 #Movement Test
 In the video below we are testing the gantrymovement script using some random piece movements. Though the speed of it maybe an issue with it causing some slip it could easily be remedied.
 ***
